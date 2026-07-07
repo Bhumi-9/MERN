@@ -41,7 +41,9 @@ requiredEnv.forEach((name) => {
 // Create an Express application instance
 // This app object handles all HTTP requests and responses
 const app = express();
-
+app.get("/",(req,res)=>{
+  res.send("API is running successfully");
+});
 // --------------------------------------------------
 // GLOBAL MIDDLEWARE
 // --------------------------------------------------
